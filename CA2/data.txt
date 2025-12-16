@@ -1,0 +1,8 @@
+[POLITICIANS]
+Steven Adams;16/08/1998;Green Party;Waterford;/
+Adam Stevens;19/02/1997;Green Party;Wicklow;/
+[ELECTIONS]
+GENERAL;Waterford Central Office;2026;10
+CANDIDATE;Steven Adams;Green Party;5
+CANDIDATE;Adam Stevens;Green Party;8
+END
